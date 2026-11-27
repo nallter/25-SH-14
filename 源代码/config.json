@@ -1,0 +1,14 @@
+{
+  "scenario": "moving",
+  "duration": 600,
+  "fps": 2,
+  "visualize": true,
+  "enable_typical": false,
+  "spawn_config": {
+    "enable": true,
+    "total_targets": 6,
+    "max_spawn_per_step": 2,
+    "spawn_interval_seconds": 300
+  }
+}
+
